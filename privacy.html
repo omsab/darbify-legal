@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Darbify — Privacy Policy / سياسة الخصوصية</title>
+  <title>Darbify — Privacy Policy / Datenschutzerklärung</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -26,7 +26,7 @@
     }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "IBM Plex Sans Arabic", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
@@ -38,6 +38,7 @@
     }
     .lang-bar {
       display: flex;
+      flex-wrap: wrap;
       gap: 12px;
       margin-bottom: 24px;
     }
@@ -64,20 +65,19 @@
     strong { color: var(--text); }
     a { color: var(--accent); }
     .meta { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
-    .rtl { direction: rtl; text-align: right; }
   </style>
 </head>
 <body>
   <main>
     <div class="lang-bar">
       <a href="#en">English</a>
-      <a href="#ar">العربية</a>
-      <a href="delete-account.html">Account Deletion / حذف الحساب</a>
+      <a href="#de">Deutsch</a>
+      <a href="delete-account.html">Account Deletion / Konto löschen</a>
     </div>
 
-    <section id="en" class="card">
+    <section id="en" class="card" lang="en">
       <h1>Darbify Privacy Policy</h1>
-      <div class="meta">App Package: <code>ai.dayone.darbify</code> · Last updated: December 14, 2026</div>
+      <div class="meta">App Package: <code>ai.dayone.darbify</code> · Last updated: December 20, 2026</div>
       <p>
         Darbify ("we", "our", or "the app") is a smart travel and city exploration companion.
         This Privacy Policy explains what data Darbify collects, how it is used, and how you can delete your account and data.
@@ -143,69 +143,70 @@
       </p>
     </section>
 
-    <section id="ar" class="card rtl">
-      <h1>سياسة الخصوصية — تطبيق Darbify</h1>
-      <div class="meta">معرف التطبيق: <code>ai.dayone.darbify</code> · آخر تحديث: 14 ديسمبر 2026</div>
+    <section id="de" class="card" lang="de">
+      <h1>Darbify Datenschutzerklärung</h1>
+      <div class="meta">App-Paket: <code>ai.dayone.darbify</code> · Zuletzt aktualisiert: 20. Dezember 2026</div>
       <p>
-        تطبيق <strong>Darbify</strong> هو رفيقك الذكي لتخطيط السفر واستكشاف المدن. توضح هذه السياسة البيانات التي يجمعها التطبيق، وكيفية استخدامها، وكيفية التحكم بها أو حذفها بالكامل.
+        Darbify („wir“, „unser“ oder „die App“) ist ein intelligenter Begleiter für Reiseplanung und Stadterkundung.
+        Diese Datenschutzerklärung erläutert, welche Daten Darbify erhebt, wie sie verwendet werden und wie Sie Ihr Konto und Ihre Daten vollständig löschen können.
       </p>
 
-      <h2>1. بيانات الحساب والمزامنة السحابية</h2>
+      <h2>1. Konto- und Cloud-Synchronisationsdaten</h2>
       <p>
-        يمكنك استخدام التطبيق كضيف أو إنشاء حساب عبر البريد الإلكتروني أو تسجيل الدخول بحساب Google أو Apple.
-        عند تسجيل الدخول، نحفظ البيانات التالية بأمان عبر خوادم Supabase (مشفرّة أثناء النقل عبر HTTPS/TLS):
-      </p>
-      <ul>
-        <li><strong>بيانات الحساب:</strong> البريد الإلكتروني، الاسم المعروض (اختياري)، رابط الصورة الشخصية (إن وُفر من مزوّد الدخول)، ومعرّف المستخدم الداخلي.</li>
-        <li><strong>بيانات السفر والتفضيلات:</strong> خطط الرحلات المحفوظة، تفضيلات التخطيط، تفاصيل وموقع الإقامة المختار عند إدخاله، الفنادق والمطاعم والفعاليات المحفوظة، وإعدادات اللغة والمظهر.</li>
-      </ul>
-
-      <h2>2. الموقع الجغرافي الاختياري (GPS)</h2>
-      <p>
-        الوصول إلى الموقع الجغرافي اختياري تماماً ولا يُستخدم إلا أثناء فتح التطبيق وعندما تضغط بنفسك على زر
-        <strong>«استخدام موقعي الحالي»</strong> لاكتشاف المطاعم القريبة أو تحديد مدينتك الحالية. تُرسل الإحداثيات عبر خوادمنا إلى مزوّدي البحث عن المواقع والمطاعم، مثل Geoapify، لإظهار النتائج القريبة. وقد يُحفظ موقع الإقامة الذي تختاره ضمن خطة الرحلة المحفوظة.
-        لا يتتبع Darbify موقعك في الخلفية أبداً، ولا يستخدمه للإعلانات.
-      </p>
-
-      <h2>3. خدمات الذكاء الاصطناعي ومزوّدو بيانات السفر</h2>
-      <p>
-        لتوليد خطط سفر مخصصة وعرض معلومات سياحية محدثة، تُعالج تفضيلات الرحلة (الوجهة، التواريخ، الاهتمامات، الوتيرة، والملاحظات الاختيارية) عبر خوادمنا على Supabase والخدمات الموثوقة التالية:
+        Sie können Darbify als Gast nutzen oder ein Konto per E-Mail, Google Sign-In oder Apple Sign-In erstellen.
+        Wenn Sie angemeldet sind, speichern wir die folgenden Daten sicher bei Supabase (verschlüsselt bei der Übertragung via HTTPS/TLS):
       </p>
       <ul>
-        <li><strong>Supabase:</strong> المصادقة وتخزين بيانات المستخدم والوظائف السحابية.</li>
-        <li><strong>OpenStreetMap و Photon:</strong> الخرائط التفاعلية والبحث عن الأماكن والمطاعم القريبة.</li>
-        <li><strong>Wikipedia و Wikimedia Commons:</strong> نبذات المدن وصور المعالم.</li>
-        <li><strong>Open-Meteo:</strong> الطقس وتحديد مواقع المدن.</li>
-        <li><strong>Google Gemini و Groq:</strong> معالجة الذكاء الاصطناعي لتوليد خطط الرحلات؛ وقد تعالج Gemini أيضاً بعض عمليات البحث عن الفعاليات والمطاعم القريبة.</li>
-        <li><strong>Geoapify و Ticketmaster:</strong> البحث عن الأماكن والمطاعم القريبة وعرض الفعاليات المباشرة.</li>
-        <li><strong>Google Sign-In / Apple Sign-In:</strong> تسجيل الدخول الاختياري.</li>
+        <li><strong>Kontodaten:</strong> E-Mail-Adresse, optionaler Anzeigename, Profilbild-URL (sofern vom Anmeldeanbieter bereitgestellt) und interne Benutzer-ID.</li>
+        <li><strong>Reisedaten und Einstellungen:</strong> Gespeicherte Reisepläne, Präferenzen zur Reiseplanung, ausgewählte Unterkunftsdetails und -standorte (falls angegeben), gespeicherte Hotels, Restaurants und Events sowie Sprach- und Designeinstellungen der App.</li>
       </ul>
 
-      <h2>4. تقارير الأعطال والأخطاء</h2>
+      <h2>2. Optionaler Standortzugriff (GPS)</h2>
       <p>
-        لتشخيص الأخطاء وتحسين استقرار التطبيق، يرسل التطبيق تلقائياً تقارير تقنية محدودة العدد إلى Supabase عند وقوع خطأ مناسب وعند توفر الاتصال. قد تتضمن التقارير بصمة الخطأ ونوعه ورسالة وبيانات تتبع منقّحة وإصدار التطبيق ونظام الجهاز واللغة وما إذا كان الخطأ قد أوقف التطبيق. ترتبط التقارير المرسلة أثناء تسجيل الدخول بمعرّف داخلي للحساب، ويُفصل هذا المعرّف عند حذف الحساب. لا يوجد خيار لتعطيل الإرسال من داخل التطبيق. تزيل أداة التنقيح بيانات الدخول الشائعة والبريد الإلكتروني ومسارات الجهاز، لكن قد تبقى في نص الخطأ معلومات تقنية أخرى.
+        Der Standortzugriff ist strikt optional und wird ausschließlich im Vordergrund verwendet, wenn Sie ausdrücklich auf
+        <em>„Aktuellen Standort verwenden“</em> tippen, um Restaurants in der Nähe oder Ihre aktuelle Stadt zu finden. Die Koordinaten werden über unser Backend an Standort- und Restaurantsuchanbieter wie Geoapify gesendet, um Ergebnisse in Ihrer Nähe abzurufen. Ein von Ihnen ausgewählter Unterkunftsstandort kann zusammen mit Ihrem gespeicherten Reiseplan hinterlegt werden.
+        Darbify verfolgt Ihren Standort <strong>niemals</strong> im Hintergrund und nutzt ihn nicht für Werbung.
       </p>
 
-      <h2>5. التخزين المحلي وفحص قدرات الجهاز</h2>
+      <h2>3. KI- und Reise-Drittanbieter</h2>
       <p>
-        يفحص التطبيق قدرات الجهاز الأساسية وحالة الاتصال محلياً فقط لتحسين الأداء والتخزين المؤقت للرحلات، ولا تغادر هذه القياسات جهازك أبداً.
+        Zur Erstellung personalisierter Reisepläne und zur Anzeige aktueller Reiseinformationen werden Ihre Reisepräferenzen (wie Reiseziel, Reisedaten, Interessen, Reisetempo und optionale Reisenotizen) sowie Suchanfragen über unser Supabase-Backend und vertrauenswürdige Datenanbieter verarbeitet, darunter:
+      </p>
+      <ul>
+        <li><strong>Supabase:</strong> Authentifizierung, Datenbankspeicherung und serverlose Edge Functions.</li>
+        <li><strong>OpenStreetMap &amp; Photon:</strong> Interaktive Kartenkacheln, Ortssuche und Entdeckung von Restaurants in der Nähe.</li>
+        <li><strong>Wikipedia &amp; Wikimedia Commons:</strong> Stadtübersichten sowie Beschreibungen und Bilder von Sehenswürdigkeiten.</li>
+        <li><strong>Open-Meteo:</strong> Wettervorhersagen und Geokodierung von Städten.</li>
+        <li><strong>Google Gemini und Groq:</strong> KI-Verarbeitung für die Erstellung von Reiseplänen; Gemini kann zudem ausgewählte Event- und Restaurantsuchen in der Nähe verarbeiten.</li>
+        <li><strong>Geoapify und Ticketmaster:</strong> Suche nach Orten/Restaurants in der Nähe und aktuelle Veranstaltungsangebote.</li>
+        <li><strong>Google Sign-In / Apple Sign-In:</strong> Optionale Anmeldung über Drittanbieter.</li>
+      </ul>
+
+      <h2>4. Diagnose- und Absturzberichte</h2>
+      <p>
+        Zur Fehleranalyse und Verbesserung der Stabilität sendet die App automatisch mengenbegrenzte technische Berichte an Supabase, sobald ein entsprechender Fehler auftritt und eine Internetverbindung besteht. Die Berichte können einen Fingerabdruck (Fingerprint), den Fehlertyp, eine bereinigte Fehlermeldung samt Stack-Trace, die App-Version, die Geräteplattform, die Sprache sowie die Information enthalten, ob der Fehler zum Absturz führte. Berichte, die im angemeldeten Zustand gesendet werden, sind mit einer internen Konto-ID verknüpft; diese Verknüpfung wird beim Löschen des Kontos entfernt. Für diese Berichterstattung gibt es in der App keine Deaktivierungsoption. Die Bereinigung entfernt gängige Zugangsdaten, E-Mail-Adressen und Gerätepfade; der Fehlertext kann jedoch weiterhin technischen Kontext enthalten.
       </p>
 
-      <h2>6. لا إعلانات ولا بيع للبيانات</h2>
+      <h2>5. Geräteleistung und lokale Speicherung</h2>
       <p>
-        لا يحتوي التطبيق على شبكات إعلانية، ولا نبيع أو نؤجّر بياناتك الشخصية لأي طرف ثالث.
+        Darbify prüft grundlegende lokale Gerätefähigkeiten (wie den ungefähren Arbeitsspeicherbereich und die Betriebssystemversion) sowie den Netzwerkstatus ausschließlich lokal auf dem Gerät, um die Reiseplanerstellung und das Offline-Caching zu optimieren. Dieser Hardware-Wert verlässt Ihr Gerät niemals.
       </p>
 
-      <h2>7. الاحتفاظ بالبيانات وحذف الحساب</h2>
+      <h2>6. Keine Werbung und kein Datenverkauf</h2>
       <p>
-        يمكنك حذف حسابك وجميع بياناتك السحابية والمحلية نهائياً في أي وقت من داخل التطبيق عبر:
-        <strong>حسابي ← حذف الحساب</strong>. للاطلاع على الخطوات التفصيلية أو طلب الحذف عبر الويب، يُرجى زيارة
-        <a href="delete-account.html">صفحة حذف الحساب</a>.
+        Darbify enthält keine Werbe-SDKs von Drittanbietern und verkauft oder vermietet Ihre personenbezogenen Daten nicht an Dritte.
       </p>
 
-      <h2>8. التواصل</h2>
+      <h2>7. Datenspeicherung und Kontolöschung</h2>
       <p>
-        لأي استفسار يتعلق بالخصوصية أو البيانات، يمكنك التواصل معنا عبر البريد الإلكتروني:
+        Sie behalten jederzeit die volle Kontrolle über Ihre Daten. Sie können Ihr Konto sowie alle zugehörigen Cloud- und lokalen Daten jederzeit direkt in der App unter
+        <strong>Profil → Konto löschen</strong> dauerhaft löschen. Vollständige Anweisungen sowie die Möglichkeit zur Löschung per E-Mail finden Sie auf unserer
+        <a href="delete-account.html">Seite zur Kontolöschung</a>.
+      </p>
+
+      <h2>8. Kontakt</h2>
+      <p>
+        Bei Fragen zum Datenschutz oder zu Datenanfragen erreichen Sie uns unter:
         <a href="mailto:omr.faerber@gmail.com">omr.faerber@gmail.com</a>
       </p>
     </section>

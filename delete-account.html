@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Darbify — Delete Account / حذف الحساب</title>
+  <title>Darbify — Delete Account / Konto löschen</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -28,7 +28,7 @@
     }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "IBM Plex Sans Arabic", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
@@ -40,6 +40,7 @@
     }
     .lang-bar {
       display: flex;
+      flex-wrap: wrap;
       gap: 12px;
       margin-bottom: 24px;
     }
@@ -65,18 +66,17 @@
     p, li { color: var(--muted); }
     strong { color: var(--text); }
     a { color: var(--accent); }
-    .rtl { direction: rtl; text-align: right; }
   </style>
 </head>
 <body>
   <main>
     <div class="lang-bar">
       <a href="#en">English</a>
-      <a href="#ar">العربية</a>
-      <a href="privacy.html">Privacy Policy / سياسة الخصوصية</a>
+      <a href="#de">Deutsch</a>
+      <a href="privacy.html">Privacy Policy / Datenschutzerklärung</a>
     </div>
 
-    <section id="en" class="card">
+    <section id="en" class="card" lang="en">
       <h1>Delete Your Darbify Account &amp; Data</h1>
       <p>
         Darbify (<code>ai.dayone.darbify</code>) gives you full control to permanently delete your account and all associated cloud and local data.
@@ -113,39 +113,39 @@
       </p>
     </section>
 
-    <section id="ar" class="card rtl">
-      <h1>حذف حسابك وبياناتك في Darbify</h1>
+    <section id="de" class="card" lang="de">
+      <h1>Ihr Darbify-Konto und Ihre Daten löschen</h1>
       <p>
-        يمنحك تطبيق <strong>Darbify</strong> (<code>ai.dayone.darbify</code>) تحكماً كاملاً لحذف حسابك وجميع بياناتك السحابية والمحلية نهائياً في أي وقت.
+        Darbify (<code>ai.dayone.darbify</code>) gibt Ihnen die volle Kontrolle, um Ihr Konto sowie alle zugehörigen Cloud- und lokalen Daten jederzeit dauerhaft zu löschen.
       </p>
 
-      <h2>الخيار الأول: الحذف الفوري من داخل التطبيق (موصى به)</h2>
+      <h2>Option 1: Sofortige Löschung in der App (empfohlen)</h2>
       <ol>
-        <li>افتح تطبيق <strong>Darbify</strong> وأنت مسجّل الدخول إلى حسابك.</li>
-        <li>انتقل إلى تبويب <strong>حسابي (Profile)</strong>.</li>
-        <li>اضغط على <strong>حذف الحساب (Delete Account)</strong> ثم أكّد الحذف.</li>
+        <li>Öffnen Sie die App <strong>Darbify</strong>, während Sie in Ihrem Konto angemeldet sind.</li>
+        <li>Wechseln Sie zum Tab <strong>Profil</strong>.</li>
+        <li>Tippen Sie auf <strong>Konto löschen</strong> und bestätigen Sie Ihre Auswahl.</li>
       </ol>
       <p>
-        يُحذف الحساب وبياناته المرتبطة فوراً، باستثناء تقارير التشخيص التقنية الموضحة أدناه.
+        Die Löschung erfolgt sofort und entfernt Ihr Authentifizierungskonto sowie alle zugehörigen Benutzerdaten, mit Ausnahme der unten beschriebenen technischen Diagnoseberichte.
       </p>
 
-      <h2>الخيار الثاني: طلب الحذف عبر البريد الإلكتروني (دون الحاجة لإعادة تثبيت التطبيق)</h2>
+      <h2>Option 2: Löschung per E-Mail anfordern (ohne Neuinstallation)</h2>
       <p>
-        إذا لم يعد التطبيق مثبّتاً على جهازك، أرسل رسالة من البريد الإلكتروني المرتبط بحسابك إلى:
+        Falls Sie die App nicht mehr installiert haben, senden Sie bitte eine E-Mail von der mit Ihrem Darbify-Konto verknüpften Adresse an
         <a href="mailto:omr.faerber@gmail.com?subject=Darbify%20Account%20Deletion%20Request">omr.faerber@gmail.com</a>
-        بعنوان <strong>«طلب حذف حساب Darbify»</strong>، وسنقوم بالتحقق وحذف حسابك وجميع بياناتك نهائياً خلال 7 أيام كحد أقصى.
+        mit dem Betreff <strong>„Antrag auf Löschung des Darbify-Kontos“</strong>. Wir prüfen die Inhaberschaft und löschen Ihr Konto innerhalb von 7 Tagen dauerhaft.
       </p>
 
-      <h2>البيانات التي يتم حذفها نهائياً</h2>
+      <h2>Welche Daten werden gelöscht?</h2>
       <ul>
-        <li>حساب المصادقة بالكامل (البريد الإلكتروني، الاسم، وربط Google أو Apple في Supabase Auth).</li>
-        <li>ملف التفضيلات الشخصية (اللغة والمظهر).</li>
-        <li>جميع خطط الرحلات المحفوظة (<code>plans</code>).</li>
-        <li>جميع الفنادق والمطاعم والفعاليات المحفوظة (<code>saved_items</code>).</li>
-        <li>سجلات الحصة اليومية المرتبطة بالحساب والنسخ المخزنة محلياً على الجهاز.</li>
+        <li>Ihr Authentifizierungskonto (E-Mail-Adresse, Anzeigename und verknüpfte Google-/Apple-Identität in Supabase Auth).</li>
+        <li>Ihre Profileinstellungen (Sprache und Design).</li>
+        <li>Alle gespeicherten Reisepläne (<code>plans</code>).</li>
+        <li>Alle gespeicherten Hotels, Restaurants und Events (<code>saved_items</code>).</li>
+        <li>Alle kontobezogenen Kontingenteinträge (<code>user_plan_limits</code>) sowie lokal zwischengespeicherte Daten.</li>
       </ul>
       <p>
-        <strong>فترة الاحتفاظ:</strong> تُحذف بيانات الحساب والرحلات الشخصية فوراً وبشكل دائم عند تأكيد الحذف من داخل التطبيق. وقد تُحتفظ بتقارير الأعطال والأخطاء التقنية المحدودة لأغراض التشخيص، مع فصل معرّف الحساب عنها عند الحذف.
+        <strong>Aufbewahrungsdauer:</strong> Kontodaten und persönliche Reisedaten werden unmittelbar nach der Bestätigung in der App (bzw. nach Verifizierung bei E-Mail-Anfragen) dauerhaft gelöscht. Mengenbegrenzte technische Absturz- und Fehlerberichte können zu Diagnosezwecken aufbewahrt werden; die zugehörige Konto-ID wird jedoch bei der Löschung des Kontos entfernt.
       </p>
     </section>
   </main>
